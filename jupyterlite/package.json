@@ -22,17 +22,17 @@
     "clean": "rimraf lib labextension tsconfig.tsbuildinfo"
   },
   "dependencies": {
-    "@jupyterlab/application": "^4.5.7",
-    "@jupyterlab/coreutils": "^6.5.7",
-    "@jupyterlab/services": "^7.5.7",
+    "@jupyterlab/application": "^4.5.8",
+    "@jupyterlab/coreutils": "^6.5.8",
+    "@jupyterlab/services": "^7.5.8",
     "@jupyterlite/apputils": "^0.7.6",
     "@jupyterlite/services": "^0.7.6",
-    "@jupyterlite/xeus": "^4.5.2",
-    "@jupyterlite/xeus-extension": "^4.5.2",
+    "@jupyterlite/xeus": "^4.5.3",
+    "@jupyterlite/xeus-extension": "^4.5.3",
     "@lumino/coreutils": "^2"
   },
   "devDependencies": {
-    "@jupyterlab/builder": "^4.5.7",
+    "@jupyterlab/builder": "^4.5.8",
     "rimraf": "^6.1.3",
     "typescript": "^6.0"
   },
